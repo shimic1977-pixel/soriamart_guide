@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SoriaMart 出店ガイド</title>
+<meta name="description" content="SoriaMart（ソリアマート）の出店ガイド。料金体系・出店フロー・必要書類・運用ルールを網羅。販売手数料一律10%・初期費用無料・月額無料。">
+<style>
+  :root {
+    --primary: #1a2a52;
+    --primary-light: #2c3f73;
+    --primary-dark: #0f1a35;
+    --accent: #d4af37;
+    --accent-light: #f5e7a3;
+    --accent-bg: #fdf9eb;
+    --bg: #f7f8fb;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --text-sub: #555;
+    --text-light: #888;
+    --border: #d9dde6;
+    --border-light: #eceef3;
+    --success: #27ae60;
+    --warning: #e67e22;
+    --error: #c0392b;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    font-size: 15px;
+  }
+
+  /* ===== Hero ===== */
+  .hero {
+    background: linear-gradient(135deg, var(--primary-dark), var(--primary), var(--primary-light));
+    color: white;
+    padding: 80px 20px 60px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 20% 50%, rgba(212, 175, 55, 0.15), transparent 50%),
+                radial-gradient(circle at 80% 50%, rgba(212, 175, 55, 0.1), transparent 50%);
+  }
+  .hero-content {
+    max-width: 900px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+  }
+  .hero h1 {
+    font-size: 36px;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    margin-bottom: 12px;
+  }
+  .hero .tagline {
+    font-size: 16px;
+    color: var(--accent-light);
+    margin-bottom: 24px;
+    letter-spacing: 0.1em;
+  }
+  .hero .subtitle {
+    font-size: 14px;
+    opacity: 0.85;
+    margin-bottom: 32px;
+  }
+  .hero-cta {
+    display: inline-block;
+    background: var(--accent);
+    color: var(--primary-dark);
+    padding: 14px 32px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.2s;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  }
+  .hero-cta:hover {
+    background: var(--accent-light);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+  }
+
+  /* ===== Container ===== */
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* ===== Quick Nav ===== */
+  .quick-nav {
+    background: white;
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  }
+  .quick-nav-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 12px 20px;
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .quick-nav a {
+    flex-shrink: 0;
+    color: var(--text-sub);
+    text-decoration: none;
+    font-size: 13px;
+    padding: 6px 12px;
+    border-radius: 4px;
+    transition: all 0.2s;
+    white-space: nowrap;
+  }
+  .quick-nav a:hover {
+    background: var(--accent-bg);
+    color: var(--primary);
+  }
+
+  /* ===== Section ===== */
+  section.part {
+    padding: 60px 0 40px;
+  }
+  .part-header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  .part-label {
+    display: inline-block;
+    background: var(--accent-bg);
+    color: var(--accent);
+    padding: 4px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    margin-bottom: 12px;
+  }
+  .part-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--primary);
+  }
+  .chapter {
+    background: var(--card);
+    border-radius: 12px;
+    padding: 32px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  }
+  .chapter h3 {
+    font-size: 22px;
+    color: var(--primary);
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--accent-light);
+  }
+  .chapter h4 {
+    font-size: 17px;
+    color: var(--primary);
+    margin: 24px 0 12px;
+    padding-left: 12px;
+    border-left: 4px solid var(--accent);
+  }
+  .chapter h5 {
+    font-size: 15px;
+    color: var(--text);
+    margin: 20px 0 8px;
+    font-weight: 700;
+  }
+  .chapter p {
+    margin-bottom: 12px;
+    color: var(--text-sub);
+  }
+  .chapter ul, .chapter ol {
+    margin: 12px 0 16px 24px;
+    color: var(--text-sub);
+  }
+  .chapter ul li, .chapter ol li {
+    margin-bottom: 6px;
+  }
+  .chapter strong { color: var(--primary); font-weight: 700; }
+
+  /* ===== Highlight Boxes ===== */
+  .highlight-box {
+    background: var(--accent-bg);
+    border-left: 4px solid var(--accent);
+    padding: 16px 20px;
+    margin: 16px 0;
+    border-radius: 0 6px 6px 0;
+  }
+  .highlight-box ul {
+    margin: 0 0 0 8px;
+    list-style: none;
+  }
+  .highlight-box li {
+    padding-left: 24px;
+    position: relative;
+    margin-bottom: 6px;
+    color: var(--text);
+    font-weight: 500;
+  }
+  .highlight-box li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-weight: 700;
+  }
+  .info-box {
+    background: #f0f4fb;
+    border-left: 4px solid var(--primary);
+    padding: 14px 18px;
+    margin: 16px 0;
+    border-radius: 0 6px 6px 0;
+    font-size: 14px;
+    color: var(--text-sub);
+  }
+  .warning-box {
+    background: #fdf3e7;
+    border-left: 4px solid var(--warning);
+    padding: 14px 18px;
+    margin: 16px 0;
+    border-radius: 0 6px 6px 0;
+    font-size: 14px;
+  }
+  .draft-box {
+    background: #f5f5f5;
+    border: 1px dashed var(--text-light);
+    padding: 20px;
+    margin: 16px 0;
+    border-radius: 6px;
+    text-align: center;
+    color: var(--text-light);
+    font-style: italic;
+  }
+
+  /* ===== Tables ===== */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+    font-size: 14px;
+    background: white;
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  th {
+    background: var(--primary);
+    color: white;
+    text-align: left;
+    padding: 10px 14px;
+    font-weight: 600;
+    font-size: 13px;
+  }
+  td {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border-light);
+  }
+  tr:last-child td { border-bottom: none; }
+  tr:nth-child(even) { background: #fafbfd; }
+  td.highlight {
+    background: var(--accent-bg);
+    font-weight: 600;
+  }
+  td.center { text-align: center; }
+  table.comparison th:last-child,
+  table.comparison td:last-child {
+    background: var(--accent-bg);
+    font-weight: 600;
+    color: var(--primary);
+  }
+
+  /* ===== Flow ===== */
+  .flow-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 20px 0;
+  }
+  .flow-step {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    background: white;
+    border-radius: 8px;
+    border: 1px solid var(--border-light);
+  }
+  .flow-step .num {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    background: var(--primary);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 14px;
+  }
+  .flow-step .text {
+    flex: 1;
+    font-size: 14px;
+    color: var(--text);
+  }
+
+  /* ===== Footer ===== */
+  footer {
+    background: var(--primary-dark);
+    color: white;
+    padding: 40px 20px 24px;
+    text-align: center;
+    margin-top: 60px;
+  }
+  footer .footer-inner {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  footer h3 {
+    font-size: 18px;
+    margin-bottom: 16px;
+    color: var(--accent-light);
+  }
+  footer .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin: 20px 0;
+    text-align: left;
+  }
+  footer .contact-box {
+    background: rgba(255,255,255,0.05);
+    padding: 16px;
+    border-radius: 8px;
+  }
+  footer .contact-box h4 {
+    color: var(--accent-light);
+    font-size: 14px;
+    margin-bottom: 8px;
+  }
+  footer .contact-box a {
+    color: white;
+    text-decoration: none;
+    word-break: break-all;
+  }
+  footer .contact-box a:hover { color: var(--accent-light); }
+  footer .company-info {
+    font-size: 13px;
+    margin-top: 24px;
+    opacity: 0.8;
+  }
+  footer .copyright {
+    margin-top: 20px;
+    font-size: 12px;
+    opacity: 0.6;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 16px;
+  }
+
+  /* ===== Responsive ===== */
+  @media (max-width: 600px) {
+    .hero { padding: 60px 20px 40px; }
+    .hero h1 { font-size: 26px; }
+    .hero .tagline { font-size: 13px; }
+    .part-title { font-size: 22px; }
+    .chapter { padding: 20px; }
+    .chapter h3 { font-size: 18px; }
+    table { font-size: 12px; }
+    th, td { padding: 6px 8px; }
+    footer .contact-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ Hero ============ -->
+<header class="hero">
+  <div class="hero-content">
+    <h1>SoriaMart 出店ガイド</h1>
+    <div class="tagline">— 暮らしのモール —</div>
+    <div class="subtitle">販売手数料 一律10%／初期費用・月額無料／決済手数料モール負担</div>
+    <a href="#part1" class="hero-cta">ガイドを読む</a>
+  </div>
+</header>
+
+<!-- ============ Quick Nav ============ -->
+<nav class="quick-nav">
+  <div class="quick-nav-inner">
+    <a href="#part1">はじめに</a>
+    <a href="#part2">費用・契約</a>
+    <a href="#part3">商品・ページ運用</a>
+    <a href="#part4">物流・取引</a>
+    <a href="#part5">法令遵守</a>
+    <a href="#part6">違反対応</a>
+    <a href="#part7">販促・サポート</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">お問い合わせ</a>
+  </div>
+</nav>
+
+<!-- ============ 第1部 ============ -->
+<section class="part" id="part1">
+  <div class="container">
+    <div class="part-header">
+      <span class="part-label">PART 1</span>
+      <h2 class="part-title">はじめに</h2>
+    </div>
+
+    <div class="chapter">
+      <h3>第1章　SoriaMartとは</h3>
+      <p>SoriaMart（ソリアマート）は、<strong>INFINIVERSE PTE.（シンガポール法人）</strong>が運営するECモールです。</p>
+      <h4>コンセプト：「暮らしのモール」</h4>
+      <p>日常生活を支える商品から、こだわりのアイテムまで。出店企業の個性を活かしながら、ユーザーの暮らしを豊かにすることを目指します。</p>
+
+      <h4>2つのサービス展開</h4>
+      <table>
+        <tr><th>サービス</th><th>内容</th><th>リリース時期</th></tr>
+        <tr><td>Web版（SoriaMart）</td><td>一般的なECモール</td><td>先行リリース（β版稼働中）</td></tr>
+        <tr><td>メタバース版（Synthoria EC）</td><td>メタバースアプリ内に出店</td><td>2027年1月予定</td></tr>
+      </table>
+      <div class="info-box">Web版に出店すれば、将来のメタバース版にも出店できます（順次案内）。</div>
+
+      <h4>運営体制</h4>
+      <table>
+        <tr><th>項目</th><th>内容</th></tr>
+        <tr><td>モール運営</td><td>INFINIVERSE PTE.（シンガポール）</td></tr>
+        <tr><td>決済代行</td><td>株式会社VERRY</td></tr>
+        <tr><td>決済プラットフォーム</td><td>Stripe Connect（Destination Charges方式）</td></tr>
+      </table>
+    </div>
+
+    <div class="chapter">
+      <h3>第2章　出店のメリット</h3>
+
+      <h4>1. シンプルな料金体系</h4>
+      <div class="highlight-box">
+        <ul>
+          <li>初期費用：無料</li>
+          <li>月額固定費：無料</li>
+          <li>販売手数料：一律10%（カテゴリ分類なし）</li>
+          <li>決済手数料：モール側が負担</li>
+        </ul>
+      </div>
+      <p><strong>売上が立たない月はコストゼロ。</strong>リスクを抑えてスタートできます。</p>
+
+      <h4>2. 主要EC各社との比較（実質料率）</h4>
+      <p>他社の料金体系には<strong>販売手数料以外にも様々なコスト</strong>があります。実質的な負担総額で比較すると、SoriaMartはシンプルでわかりやすい設計です。</p>
+      <table class="comparison">
+        <tr><th>項目</th><th>大手モールA</th><th>大手モールB</th><th>SoriaMart</th></tr>
+        <tr><td>初期費用</td><td>60,000円</td><td>無料</td><td>無料</td></tr>
+        <tr><td>月額固定費</td><td>25,000〜130,000円</td><td>4,900円</td><td>無料</td></tr>
+        <tr><td>販売手数料</td><td>2.0〜7.0%</td><td>8〜15%</td><td>10%（一律）</td></tr>
+        <tr><td>決済手数料</td><td>別建て2.5〜3.5%</td><td>内包</td><td>モール負担</td></tr>
+        <tr><td>ポイント原資</td><td>1%必須</td><td>任意</td><td>検討中</td></tr>
+        <tr><td>アフィリエイト原資</td><td>2.0〜4.0%必須</td><td>モール負担</td><td>検討中</td></tr>
+        <tr><td><strong>実質料率合計</strong></td><td><strong>約7.5〜15.5%</strong></td><td><strong>約8〜15%</strong></td><td><strong>10%＋検討中分</strong></td></tr>
+      </table>
+      <div class="info-box">※大手モールA／Bは業界の代表的なECモールです。料率は2026年6月時点の公開情報に基づき作成。</div>
+      <p><strong>「販売手数料10%だけ払えばいい」</strong>というシンプルさが特長です。</p>
+
+      <h4>3. 将来のメタバース版への展開</h4>
+      <p>2027年1月に Synthoria（メタバースアプリ）内に EC機能がオープン予定。SoriaMart 出店企業は<strong>優先的にメタバース版にも出店可能</strong>です（詳細は別途案内）。</p>
+    </div>
+
+    <div class="chapter">
+      <h3>第3章　出店までのフロー</h3>
+      <div class="flow-steps">
+        <div class="flow-step"><div class="num">1</div><div class="text">出店申込フォーム入力（所要時間：20〜30分）</div></div>
+        <div class="flow-step"><div class="num">2</div><div class="text">審査（5〜10営業日）</div></div>
+        <div class="flow-step"><div class="num">3</div><div class="text">必要書類のメール提出</div></div>
+        <div class="flow-step"><div class="num">4</div><div class="text">出店契約（クラウドサインで電子契約）</div></div>
+        <div class="flow-step"><div class="num">5</div><div class="text">管理画面アカウント発行</div></div>
+        <div class="flow-step"><div class="num">6</div><div class="text">商品登録・ページ作成</div></div>
+        <div class="flow-step"><div class="num">7</div><div class="text">開店・販売開始</div></div>
+      </div>
+      <div class="info-box">申込から開店まで、目安として<strong>約1〜1.5ヶ月</strong>です。</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 第2部 ============ -->
+<section class="part" id="part2">
+  <div class="container">
+    <div class="part-header">
+      <span class="part-label">PART 2</span>
+      <h2 class="part-title">費用・契約</h2>
+    </div>
+
+    <div class="chapter">
+      <h3>第4章　料金体系</h3>
+
+      <h4>4-1. 基本料金</h4>
+      <table>
+        <tr><th>項目</th><th>金額</th></tr>
+        <tr><td>初期費用</td><td class="highlight">無料</td></tr>
+        <tr><td>月額システム利用料</td><td class="highlight">無料</td></tr>
+        <tr><td>販売手数料</td><td class="highlight">一律10%（カテゴリ分類なし）</td></tr>
+        <tr><td>決済手数料</td><td class="highlight">モール側負担（追加コストなし）</td></tr>
+      </table>
+
+      <h4>4-2. 手数料の計算対象</h4>
+      <p>販売手数料の計算対象は、<strong>商品価格＋送料＋消費税の合計</strong>です。</p>
+      <h5>計算例：商品5,000円＋送料1,000円＋消費税10%</h5>
+      <table>
+        <tr><td>商品価格</td><td>5,000円</td></tr>
+        <tr><td>送料</td><td>1,000円</td></tr>
+        <tr><td>消費税</td><td>600円（商品＋送料に対する10%）</td></tr>
+        <tr><td><strong>合計</strong></td><td><strong>6,600円</strong></td></tr>
+        <tr><td>販売手数料</td><td>6,600円 × 10% = <strong>660円</strong></td></tr>
+        <tr><td>決済手数料</td><td>モール側負担</td></tr>
+        <tr><td><strong>出店者の受取額</strong></td><td><strong>5,940円</strong></td></tr>
+      </table>
+
+      <h4>4-3. アフィリエイト原資・ポイント原資</h4>
+      <div class="warning-box"><strong>現在検討中です。</strong>詳細は後日告知予定。</div>
+    </div>
+
+    <div class="chapter">
+      <h3>第5章　契約フロー</h3>
+      <h4>5-1. 申込から契約までのステップ</h4>
+      <ol>
+        <li>出店申込フォーム入力（オンライン・20〜30分）</li>
+        <li>書類審査（5〜10営業日）</li>
+        <li>追加書類のメール提出依頼</li>
+        <li>クラウドサインで契約締結（電子契約）</li>
+        <li>管理画面アカウント発行</li>
+      </ol>
+
+      <h4>5-2. 契約の主な内容</h4>
+      <table>
+        <tr><th>項目</th><th>内容</th></tr>
+        <tr><td>契約形態</td><td>出店契約書（INFINIVERSE PTE.×出店企業）</td></tr>
+        <tr><td>契約期間</td><td>1年自動更新</td></tr>
+        <tr><td>締結方法</td><td>クラウドサイン（電子契約）</td></tr>
+        <tr><td>準拠法</td><td>日本法</td></tr>
+        <tr><td>紛争管轄</td><td>東京地方裁判所</td></tr>
+      </table>
+
+      <h4>5-3. 関連書類</h4>
+      <ul>
+        <li>出店契約書</li>
+        <li>出店企業向け利用規約</li>
+        <li>個人情報取扱契約書</li>
+        <li>プライバシーポリシー</li>
+        <li>特定商取引法に基づく表記</li>
+      </ul>
+    </div>
+
+    <div class="chapter">
+      <h3>第6章　必要書類</h3>
+      <h4>6-1. 法人の場合</h4>
+      <table>
+        <tr><th>#</th><th>書類</th><th>注意点</th></tr>
+        <tr><td>1</td><td>履歴事項全部証明書</td><td>発行から3ヶ月以内</td></tr>
+        <tr><td>2</td><td>代表者の本人確認書類</td><td>運転免許証等</td></tr>
+        <tr><td>3</td><td>振込先口座情報</td><td>通帳コピー等</td></tr>
+        <tr><td>4</td><td>インボイス登録番号（任意）</td><td>T+13桁</td></tr>
+        <tr><td>5</td><td>商材別ライセンス</td><td>該当する場合のみ</td></tr>
+      </table>
+
+      <h4>6-2. 個人事業主の場合</h4>
+      <table>
+        <tr><th>#</th><th>書類</th><th>注意点</th></tr>
+        <tr><td>1</td><td>開業届の控え</td><td>受付印あり</td></tr>
+        <tr><td>2</td><td>本人確認書類</td><td>顔写真付き</td></tr>
+        <tr><td>3</td><td>振込先口座情報</td><td>通帳コピー等</td></tr>
+        <tr><td>4</td><td>インボイス登録番号（任意）</td><td>T+13桁</td></tr>
+        <tr><td>5</td><td>商材別ライセンス</td><td>該当する場合のみ</td></tr>
+      </table>
+
+      <h4>6-3. 商材別ライセンス</h4>
+      <table>
+        <tr><th>商材</th><th>必要なライセンス</th></tr>
+        <tr><td>食品・飲料</td><td>食品衛生法関連許可</td></tr>
+        <tr><td>酒類</td><td>通信販売酒類小売業免許</td></tr>
+        <tr><td>医薬品・医療機器</td><td>医薬品販売業許可・高度管理医療機器販売業許可 等</td></tr>
+        <tr><td>化粧品</td><td>化粧品製造販売業許可</td></tr>
+        <tr><td>中古品</td><td>古物商許可</td></tr>
+        <tr><td>輸入品（食品等）</td><td>輸入食品届出</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 第3部 ============ -->
+<section class="part" id="part3">
+  <div class="container">
+    <div class="part-header">
+      <span class="part-label">PART 3</span>
+      <h2 class="part-title">商品・ページ運用</h2>
+    </div>
+
+    <div class="chapter">
+      <h3>第7章　商品登録ガイドライン</h3>
+      <h4>7-1. 基本ルール</h4>
+      <ol>
+        <li>真実かつ正確な情報を記載</li>
+        <li>誤解を招く表現の禁止</li>
+        <li>法令・公序良俗に反する商品の出品禁止</li>
+        <li>第三者の権利を侵害しない</li>
+      </ol>
+      <h4>7-2. 商品情報の必須項目</h4>
+      <table>
+        <tr><th>項目</th><th>内容</th></tr>
+        <tr><td>商品名</td><td>簡潔で分かりやすく</td></tr>
+        <tr><td>商品説明</td><td>200文字以上推奨</td></tr>
+        <tr><td>商品画像</td><td>メイン画像＋サブ画像最大10枚</td></tr>
+        <tr><td>価格</td><td>税込価格を自動計算</td></tr>
+        <tr><td>在庫数</td><td>リアルタイム反映</td></tr>
+        <tr><td>配送方法</td><td>配送業者・追跡可否</td></tr>
+      </table>
+    </div>
+
+    <div class="chapter">
+      <h3>第8章　商品名・画像ルール</h3>
+      <h4>8-1. 商品名のルール</h4>
+      <h5>NG表現</h5>
+      <ul>
+        <li>「最安値」「日本一」「No.1」等の最上級表現（根拠なし）</li>
+        <li>「絶対」「必ず」「100%」等の断定表現</li>
+        <li>関係ない商品名・キーワードの羅列</li>
+        <li>半角・全角の不統一</li>
+      </ul>
+      <h5>文字数</h5>
+      <ul>
+        <li>推奨：30〜60文字</li>
+        <li>上限：80文字</li>
+      </ul>
+
+      <h4>8-2. 商品画像のルール</h4>
+      <h5>メイン画像</h5>
+      <ul>
+        <li>白背景の商品単体写真が原則</li>
+        <li>テキスト要素は20%以下</li>
+        <li>「SALE」「送料無料」等のテキスト追加禁止</li>
+        <li>解像度：最低 1000×1000px 推奨</li>
+      </ul>
+      <h5>サブ画像</h5>
+      <ul>
+        <li>商品の使用シーン、サイズ感、ディテール等</li>
+        <li>最大10枚まで</li>
+      </ul>
+    </div>
+
+    <div class="chapter">
+      <h3>第9章　価格表示ルール</h3>
+      <h4>9-1. 価格設定</h4>
+      <ul>
+        <li>税抜価格のみ入力 → 税込価格は自動計算（10%）</li>
+        <li>価格変更はいつでも可能（即時反映）</li>
+      </ul>
+
+      <h4>9-2. 二重価格表示（割引表記）</h4>
+      <table>
+        <tr><th>表記</th><th>可否</th><th>条件</th></tr>
+        <tr><td>「定価○○円→特価○○円」</td><td class="center">⭕</td><td>過去販売実績がある価格のみ比較対象</td></tr>
+        <tr><td>「メーカー希望小売価格→○○円」</td><td class="center">⭕</td><td>メーカー公式価格の証跡が必要</td></tr>
+        <tr><td>「通常○○円→特価○○円」</td><td class="center">△</td><td>過去販売実績の根拠が必要</td></tr>
+        <tr><td>「最安値○○円」</td><td class="center">❌</td><td>根拠不明はNG（景表法違反）</td></tr>
+      </table>
+
+      <h4>9-3. セール・キャンペーン表記</h4>
+      <ul>
+        <li>景品表示法を遵守</li>
+        <li>「全品○%OFF」は実態と乖離しないこと</li>
+        <li>セール終了後は速やかに通常価格に戻す</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 第4部 ============ -->
+<section class="part" id="part4">
+  <div class="container">
+    <div class="part-header">
+      <span class="part-label">PART 4</span>
+      <h2 class="part-title">物流・取引</h2>
+    </div>
+
+    <div class="chapter">
+      <h3>第10章　配送・送料ガイドライン</h3>
+      <h4>10-1. 送料設定（出店企業が任意で設定）</h4>
+      <ul>
+        <li>全国一律</li>
+        <li>地域別</li>
+        <li>重量別</li>
+        <li>一定金額以上送料無料</li>
+      </ul>
+      <h4>10-2. 配送業者</h4>
+      <ul>
+        <li>ヤマト運輸／佐川急便／日本郵便／西濃運輸／福山通運</li>
+        <li>DHL／FedEx／UPS（国際配送）</li>
+      </ul>
+      <h4>10-3. 配送リードタイム</h4>
+      <p>受注から出荷までの標準リードタイムを明示してください（当日出荷／翌営業日出荷／2〜3営業日 等）。</p>
+      <h4>10-4. 海外発送</h4>
+      <p>対応可・不可を明示。対応可の場合は対応地域も明記してください。</p>
+    </div>
+
+    <div class="chapter">
+      <h3>第11章　注文・出荷対応</h3>
+      <h4>11-1. 注文受付フロー</h4>
+      <div class="flow-steps">
+        <div class="flow-step"><div class="num">1</div><div class="text">ユーザーが注文</div></div>
+        <div class="flow-step"><div class="num">2</div><div class="text">出店企業へ通知メール</div></div>
+        <div class="flow-step"><div class="num">3</div><div class="text">在庫確認・受注処理</div></div>
+        <div class="flow-step"><div class="num">4</div><div class="text">出荷準備・配送業者へ引き渡し</div></div>
+        <div class="flow-step"><div class="num">5</div><div class="text">ユーザーへ配送追跡番号送付</div></div>
+      </div>
+
+      <h4>11-2. 受注後の対応</h4>
+      <table>
+        <tr><th>タイミング</th><th>対応内容</th></tr>
+        <tr><td>受注当日</td><td>注文受付メール送信（自動）</td></tr>
+        <tr><td>受注〜2営業日以内</td><td>在庫確認・出荷準備</td></tr>
+        <tr><td>出荷時</td><td>配送追跡番号をユーザーに通知</td></tr>
+        <tr><td>出荷遅延時</td><td>24時間以内にユーザーへ通知</td></tr>
+      </table>
+
+      <h4>11-3. キャンセル対応</h4>
+      <div class="warning-box"><strong>現在検討中。詳細ルールは後日告知予定</strong>です。<br>（仮ルール：発送前はキャンセル可、発送後は返品ポリシーに従って対応）</div>
+    </div>
+
+    <div class="chapter">
+      <h3>第12章　返品・交換ポリシー</h3>
+      <h4>12-1. 返品の基本ルール</h4>
+      <table>
+        <tr><th>区分</th><th>対応</th></tr>
+        <tr><td>商品不良・初期不良</td><td>全額返金＋送料モール負担</td></tr>
+        <tr><td>配送事故</td><td>配送業者と連携・全額返金</td></tr>
+        <tr><td>出店企業の発送ミス</td><td>全額返金＋出店企業負担</td></tr>
+        <tr><td>ユーザー都合の返品</td><td>原則7日以内・返送送料はユーザー負担</td></tr>
+        <tr><td>イメージ違い</td><td>ケースバイケース判断</td></tr>
+      </table>
+
+      <h4>12-2. 販売手数料の返金ルール</h4>
+      <table>
+        <tr><th>ケース</th><th>販売手数料の返金</th></tr>
+        <tr><td>配送事故・初期不良・ユーザー都合</td><td>モール側から出店企業に返金</td></tr>
+        <tr><td>出店企業の発送ミス・著しい乖離</td><td>返金なし</td></tr>
+        <tr><td>不良品の隠匿販売</td><td>返金なし＋違反対応の対象</td></tr>
+      </table>
+      <div class="warning-box">⚠️ 決済手数料（モール負担）は返金されません（Stripe側の仕様）。</div>
+
+      <h4>12-3. 返金タイミング</h4>
+      <p>全額返金は、返品商品の到着確認後 <strong>5営業日以内</strong>に実施します。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 第5部 ============ -->
+<section class="part" id="part5">
+  <div class="container">
+    <div class="part-header">
+      <span class="part-label">PART 5</span>
+      <h2 class="part-title">法令遵守</h2>
+    </div>
+
+    <div class="chapter">
+      <h3>第13章　出品不可商品</h3>
+      <h4>13-1. 法令違反となる商品</h4>
+      <ul>
+        <li>違法薬物・麻薬・覚醒剤</li>
+        <li>銃器・刀剣類・武器</li>
+        <li>偽造品・コピー品（ブランド模造品 等）</li>
+        <li>児童ポルノ・わいせつ物</li>
+        <li>盗品</li>
+      </ul>
+      <h4>13-2. 取扱に許可が必要な商品（ライセンス未取得時はNG）</h4>
+      <ul>
+        <li>酒類（酒類販売業免許）</li>
+        <li>医薬品・医療機器（薬機法関連許可）</li>
+        <li>中古品（古物商許可）</li>
+        <li>食品（食品衛生法関連許可）</li>
+      </ul>
+      <h4>13-3. 公序良俗・モールポリシーに反する商品</h4>
+      <ul>
+        <li>アダルト商品（明示的に性的なもの）</li>
+        <li>政治的・宗教的勧誘を主目的とする商品</li>
+        <li>動物（生体）</li>
+        <li>危険物（火薬・引火性物質 等）</li>
+      </ul>
+      <h4>13-4. プラットフォーム判断による制限商品</h4>
+      <p>運営判断で随時制限する場合があります：</p>
+      <ul>
+        <li>高額すぎる商品（500万円超 等）</li>
+        <li>出品意図が不明確な商品</li>
+        <li>過去にトラブルが多発したカテゴリ商品</li>
+      </ul>
+    </div>
+
+    <div class="chapter">
+      <h3>第14章　景品表示法・薬機法</h3>
+      <h4>14-1. 景品表示法（景表法）</h4>
+      <h5>優良誤認の禁止</h5>
+      <p>実際より著しく優良であると示す表示の禁止。</p>
+      <ul>
+        <li>NG例：「業界No.1」「すぐに痩せる」「産地偽装」</li>
+      </ul>
+      <h5>有利誤認の禁止</h5>
+      <p>価格・取引条件で著しく有利と示す表示の禁止。</p>
+      <ul>
+        <li>NG例：「最安値」（根拠不明）、二重価格表示の虚偽</li>
+      </ul>
+
+      <h4>14-2. 薬機法（医薬品医療機器等法）</h4>
+      <h5>化粧品</h5>
+      <ul>
+        <li>化粧品の効能効果は厚生労働省が定めた56項目以内</li>
+        <li>「シワが消える」等の医薬品的効能はNG</li>
+        <li>「ご使用いただいた声」「期待できる」等で対応</li>
+      </ul>
+      <h5>サプリメント・健康食品</h5>
+      <ul>
+        <li>「治る」「予防する」「効く」等の医薬品的表現はNG</li>
+        <li>「○○成分を配合」「サポート成分」等で対応</li>
+      </ul>
+      <h5>医療機器</h5>
+      <ul>
+        <li>一般／管理／高度管理医療機器の区分に応じた許可が必要</li>
+      </ul>
+    </div>
+
+    <div class="chapter">
+      <h3>第15章　個人情報保護</h3>
+      <h4>15-1. 個人情報保護法の遵守</h4>
+      <ol>
+        <li>利用目的の範囲内での使用</li>
+        <li>適切な安全管理措置</li>
+        <li>第三者提供時の同意取得</li>
+        <li>保管期限後の適切な削除</li>
+      </ol>
+
+      <h4>15-2. SoriaMart特有の重要事項</h4>
+      <h5>個人情報の海外移転について</h5>
+      <p>SoriaMart 運営会社は <strong>INFINIVERSE PTE.（シンガポール法人）</strong>です。出店企業から取得した個人情報および顧客情報は、INFINIVERSE PTE.に共有されます。</p>
+      <div class="info-box">ユーザーの同意はSoriaMart利用規約で取得いたしますが、<strong>出店企業の皆さまにおかれましても、自社のプライバシーポリシー内で以下を明記いただくことを推奨します</strong>：
+        <br><br>「当社が取得した個人情報の一部は、SoriaMart運営会社 INFINIVERSE PTE.（シンガポール）に共有され、海外で保管・処理される場合があります。」
+        <br><br>これは個人情報保護法 第28条（外国にある第三者への提供の制限）に基づく対応です。
+      </div>
+
+      <h4>15-3. 個人情報取扱責任者</h4>
+      <p>出店企業ごとに<strong>個人情報取扱責任者を1名以上任命</strong>してください。</p>
+    </div>
+
+    <div class="chapter">
+      <h3>第16章　知的財産権</h3>
+      <h4>16-1. 他社の権利侵害の禁止</h4>
+      <ul>
+        <li>商標権／著作権／意匠権／特許権／パブリシティ権</li>
+      </ul>
+      <h4>16-2. 出店企業の責任</h4>
+      <ul>
+        <li>出品前に商標・意匠・著作権の確認を実施</li>
+        <li>他社ブランド品は正規代理店契約等の証跡を保管</li>
+        <li>海外ブランドの並行輸入品はモールに事前相談</li>
+      </ul>
+      <h4>16-3. 侵害発生時の対応</h4>
+      <ul>
+        <li>該当商品の即時削除</li>
+        <li>違反対応の対象</li>
+        <li>重大な場合は契約解除・違約金請求</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 第6部 ============ -->
+<section class="part" id="part6">
+  <div class="container">
+    <div class="part-header">
+      <span class="part-label">PART 6</span>
+      <h2 class="part-title">違反・ペナルティ</h2>
+    </div>
+
+    <div class="chapter">
+      <h3>第17章　違反対応の段階</h3>
+      <p>SoriaMart では、出店企業の違反行為に対し、以下の段階的対応を行います。</p>
+      <div class="flow-steps">
+        <div class="flow-step"><div class="num">1</div><div class="text"><strong>警告通知</strong>：メール・管理画面で通知。改善期限を明示</div></div>
+        <div class="flow-step"><div class="num">2</div><div class="text"><strong>改善指導（書面）</strong>：正式な指導。継続違反時の処分予告</div></div>
+        <div class="flow-step"><div class="num">3</div><div class="text"><strong>一時出店停止</strong>：商品ページ非公開・新規受注停止</div></div>
+        <div class="flow-step"><div class="num">4</div><div class="text"><strong>契約解除</strong>：重大違反・再三の指示無視時</div></div>
+      </div>
+
+      <h4>17-2. 重大違反は即時対応</h4>
+      <p>以下は段階を経ず、直ちに出店停止・契約解除の対象となります：</p>
+      <ul>
+        <li>違法商品の販売</li>
+        <li>詐欺・反社会的勢力との関係</li>
+        <li>個人情報漏洩（故意・重過失）</li>
+        <li>知的財産権侵害（重大）</li>
+      </ul>
+
+      <h4>17-3. 違反対応の詳細ルール</h4>
+      <div class="warning-box">詳細な違反対応基準・運用ルールは別途定めます。</div>
+    </div>
+
+    <div class="chapter">
+      <h3>第18章　違約金規定</h3>
+      <h4>18-1. 違約金が発生するケース</h4>
+      <table>
+        <tr><th>違反内容</th><th>違約金額</th></tr>
+        <tr><td>重大な契約違反（虚偽情報・反社会的行為 等）</td><td class="highlight">100万円</td></tr>
+        <tr><td>知的財産権侵害（重大）</td><td class="highlight">100万円</td></tr>
+        <tr><td>個人情報漏洩（出店企業の故意・重過失）</td><td class="highlight">100万円</td></tr>
+        <tr><td>違法商品の販売</td><td class="highlight">100万円＋契約解除</td></tr>
+      </table>
+      <h4>18-2. 損害賠償</h4>
+      <ul>
+        <li>モール側または第三者に損害が発生した場合は、違約金とは別に損害賠償を請求</li>
+        <li>ユーザーへの返金対応費用も出店企業負担となる場合あり</li>
+      </ul>
+      <h4>18-3. 違約金の支払い</h4>
+      <ul>
+        <li>違約金請求後 30日以内に支払い</li>
+        <li>振込先：出店契約書記載の口座へ</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 第7部 ============ -->
+<section class="part" id="part7">
+  <div class="container">
+    <div class="part-header">
+      <span class="part-label">PART 7</span>
+      <h2 class="part-title">販促・サポート</h2>
+    </div>
+
+    <div class="chapter">
+      <h3>第19章　アフィリエイト・ポイント</h3>
+      <h4>19-1. 現在の方針</h4>
+      <div class="warning-box"><strong>アフィリエイト機能・ポイント原資負担については現在検討中です。</strong><br>詳細は後日、出店企業の皆さまへ別途ご案内いたします。</div>
+      <h4>19-2. 想定される選択肢</h4>
+      <ul>
+        <li><strong>アフィリエイト</strong>：出店企業が任意で参加する形式 or モール側で原資負担</li>
+        <li><strong>ポイント</strong>：購入金額に応じたユーザー還元（料率は未定）</li>
+      </ul>
+    </div>
+
+    <div class="chapter">
+      <h3>第20章　キャンペーン参加</h3>
+      <h4>20-1. モール主催のキャンペーン</h4>
+      <ul>
+        <li>セール（季節セール・記念日セール 等）</li>
+        <li>特集ページ（ジャンル別・テーマ別）</li>
+        <li>新商品紹介</li>
+      </ul>
+      <h4>20-2. 参加意思の確認</h4>
+      <ul>
+        <li>キャンペーン参加は任意</li>
+        <li>参加企業には企画詳細・期間・割引率等を事前案内</li>
+        <li>参加意思確認はメールまたは管理画面で実施</li>
+      </ul>
+      <h4>20-3. 出店企業独自のセール</h4>
+      <ul>
+        <li>24時間以上前に管理画面で告知</li>
+        <li>価格表示ルール（第9章）を遵守</li>
+      </ul>
+    </div>
+
+    <div class="chapter">
+      <h3>第21章　カスタマーサポート</h3>
+      <h4>21-1. ユーザー対応の責任分担</h4>
+      <table>
+        <tr><th>対応内容</th><th>責任</th></tr>
+        <tr><td>商品に関する問い合わせ</td><td>出店企業</td></tr>
+        <tr><td>配送・返品に関する問い合わせ</td><td>出店企業</td></tr>
+        <tr><td>モール全般・決済に関する問い合わせ</td><td>モール側</td></tr>
+        <tr><td>トラブル時のエスカレーション</td><td>モール側がサポート</td></tr>
+      </table>
+      <h4>21-2. 出店企業に求めるサポート水準</h4>
+      <ul>
+        <li>問い合わせから24時間以内の初動返信（土日祝除く）</li>
+        <li>営業時間の明示（管理画面で設定）</li>
+        <li>不在期間（GW・お盆・年末年始等）の事前告知</li>
+      </ul>
+      <h4>21-3. モール側のサポート</h4>
+      <ul>
+        <li>平日 10:00〜18:00（土日祝休み）</li>
+        <li>メール：support@soria-mart.com</li>
+        <li>出店企業専用のサポート窓口あり</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="part" id="faq">
+  <div class="container">
+    <div class="part-header">
+      <span class="part-label">FAQ</span>
+      <h2 class="part-title">よくある質問</h2>
+    </div>
+    <div class="chapter">
+      <div class="draft-box">こちらのセクションは現在準備中です。<br>頻出のご質問を、後日まとめて掲載予定です。</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Footer ============ -->
+<footer id="contact">
+  <div class="footer-inner">
+    <h3>お問い合わせ・運営会社情報</h3>
+
+    <div class="contact-grid">
+      <div class="contact-box">
+        <h4>出店検討中の企業様</h4>
+        出店申込：<a href="https://shimic1977-pixel.github.io/soriamart-vendor-application/" target="_blank">申込フォーム</a><br>
+        メール：<a href="mailto:sales@soria-mart.com">sales@soria-mart.com</a>
+      </div>
+      <div class="contact-box">
+        <h4>既存出店企業様</h4>
+        管理画面：専用サポートフォーム<br>
+        メール：<a href="mailto:support@soria-mart.com">support@soria-mart.com</a><br>
+        営業時間：平日 10:00〜18:00
+      </div>
+    </div>
+
+    <div class="company-info">
+      <strong>モール運営：</strong> INFINIVERSE PTE. LTD.（シンガポール）<br>
+      <strong>決済代行：</strong> 株式会社VERRY<br>
+      <strong>サービス：</strong> SoriaMart（ソリアマート）／<a href="https://soria-mart.com">https://soria-mart.com</a>
+    </div>
+
+    <div class="copyright">
+      © 2026 INFINIVERSE PTE. LTD. All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
